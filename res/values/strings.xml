@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LED Quote</string>
+    <string name="widget_desc">Your quote in big LED lights. Resize it freely.</string>
+    <string name="default_quote">TAP TO SET YOUR QUOTE</string>
+    <string name="hint_widget">Editing this widget. Changes show on your home screen after you press Save.</string>
+    <string name="hint_app">To add the widget: long-press your home screen, tap Widgets, and pick LED Quote. Then tap the widget to edit it. What you save here becomes the look of every new widget.</string>
+    <string name="label_quote">Your quote</string>
+    <string name="label_color">LED color</string>
+    <string name="label_glow">Glow</string>
+    <string name="label_bg">Black background (turn off for see-through)</string>
+    <string name="label_auto">Fit text to the widget size automatically</string>
+    <string name="label_size">Text size</string>
+    <string name="save">Save</string>
+    <string name="saved">Saved</string>
+</resources>

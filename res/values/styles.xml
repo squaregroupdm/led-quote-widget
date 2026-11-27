@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="led_green">#39FF14</color>
+    <color name="icon_bg">#050505</color>
+    <style name="AppTheme" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:colorAccent">@color/led_green</item>
+        <item name="android:colorPrimary">#101010</item>
+        <item name="android:colorPrimaryDark">#000000</item>
+        <item name="android:windowBackground">@color/icon_bg</item>
+    </style>
+</resources>
